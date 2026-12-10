@@ -1,4 +1,3 @@
-
 name: Build Tianyin Plus APK
 on:
   workflow_dispatch:
@@ -58,4 +57,75 @@ jobs:
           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
-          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
+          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
+          MAMB9RZW9aGQrMV8QcwWynmR56fz/RlYz29nMR8+1lbW8OHQ6NK9D1+XhJ80pLMqP7Q2dqzFLvK69Zp4/S+L9RufN9Y+rl9f7nEq
+          RjFTWNOxbgk1OrS2H4PFxXeTYbycEPWajJI2JxmzVllAbh9Ep7gUFzWdHz3oyZeifOzFP23AyvHzQ+PjY6PDLDgd3cfDUPphgMTF
+          2J/WiTuhmQu+e2T+LZVh5K2Ui4I3ommqZr/6iX+tofHsQmNtefPh4/rX75m3v9785nPXXyLw1GfaeH6tfu+WuXJt8+El8/bVjSdf
+          mssr5rXFCPHVRD1Nt2z1tE5H1PnjFbmVwcGtLLHr6y9kc9Mlni9ky0J/RogQuxA4ASIV0pK+X5vsxdIpvVg5hbwCDdUa6LhuFeR8
+          hTUnCqjvHvzzKkfwW+xV8/ZfX9x4xLITr1gwre2/TrrQ99ma/Yi/ny7KILdHHKk/gtvxEJW9iu+kfnCzdWQSOLI8f4SurZudVy9i
+          idXle421k90Nr89XplU59mqi2e3/APsJnos5awAA
+          PATCH_BASE64
+          base64 -d /tmp/tianyin-plus.b64 | gzip -d > /tmp/tianyin-plus.patch
+          git apply --check /tmp/tianyin-plus.patch
+          git apply /tmp/tianyin-plus.patch
+      - name: Set up Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+      - name: Install Android 36 SDK
+        run: sdkmanager "platforms;android-36" "build-tools;36.0.0"
+      - name: Build signed debug APK
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon assembleDebug
+          mkdir -p dist
+          cp app/build/outputs/apk/debug/app-debug.apk dist/TianyinWallpaper-Plus-3.6.4.apk
+      - name: Upload installable APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: TianyinWallpaper-Plus-APK
+          path: dist/TianyinWallpaper-Plus-3.6.4.apk
+          if-no-files-found: error
